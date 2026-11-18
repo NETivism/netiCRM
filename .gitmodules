@@ -1,11 +1,11 @@
 [submodule "drupal"]
 	path = drupal
-	url = https://github.com/NETivism/netiCRM-drupal.git
+	url = ../netiCRM-drupal.git
 	branch = 7.x-develop
 [submodule "neticrm"]
 	path = neticrm
-	url = https://github.com/NETivism/netiCRM-neticrm.git
+	url = ../netiCRM-neticrm.git
 	branch = 7.x-develop
 [submodule ".claude"]
 	path = .claude
-	url = https://github.com/NETivism/netiCRM-claude.git
+	url = ../netiCRM-claude.git
